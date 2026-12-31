@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "WWW",
+  "WMW",
+  " S "
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:white_wool"
+  },
+  "M": {
+   "item": "minecraft:ender_pearl"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "missaomod:guilda_abismo",
+  "count": 1
+ }
+}

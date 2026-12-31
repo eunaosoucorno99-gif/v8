@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "LLL",
+  "A A",
+  "L L"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:leather"
+  },
+  "A": {
+   "item": "minecraft:lapis_lazuli"
+  }
+ },
+ "result": {
+  "item": "missaomod:calca"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CCC",
+  "CMC",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:packed_ice"
+  },
+  "M": {
+   "item": "minecraft:diamond_block"
+  }
+ },
+ "result": {
+  "item": "missaomod:ovo_glacial"
+ }
+}
