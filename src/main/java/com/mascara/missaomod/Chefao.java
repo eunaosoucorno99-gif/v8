@@ -135,8 +135,7 @@ public class Chefao extends Zombie {
         if (getPersistentData().getBoolean("mm_fraco") && random.nextInt(4) != 0) return;
         ItemStack premio = new ItemStack(espada.get());
         // chefão de portal: a espada vai direto para o inventário de quem entrou
-           if (getPersistentData().hasUUID("mm_dono")
-                   if (getPersistentData().hasUUID("mm_dono") && level().getServer() != null) {
+               if (getPersistentData().hasUUID("mm_dono") && level().getServer() != null) {
          ServerPlayer p = level().getServer().getPlayerList().getPlayer(getPersistentData().getUUID("mm_dono"));
          if (p != null && p.addItem(premio)) return;
      }
